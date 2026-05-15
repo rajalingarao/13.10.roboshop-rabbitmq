@@ -2,6 +2,7 @@
 
 We use bastion host as Docker server and EKS client.
 Make sure `aws configure` is done in bastion and connected to EKS cluster.
+
 ```
 aws eks update-kubeconfig --region us-east-1 --name roboshop-dev
 ```
